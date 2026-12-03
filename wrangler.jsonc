@@ -1,0 +1,10 @@
+{
+  // Configuración de Cloudflare Workers: publica la web estática generada por Vite.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cumbre",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
